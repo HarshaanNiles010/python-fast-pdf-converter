@@ -1,0 +1,52 @@
+# ============================================================
+# requirements.txt — Python Fast PDF Converter
+# ============================================================
+# This file is provided for compatibility (Docker, CI, pip).
+# The source of truth is pyproject.toml managed by uv.
+#
+# To regenerate from uv:
+#   uv pip compile pyproject.toml -o requirements.txt
+#
+# To install with pip (if not using uv):
+#   pip install -r requirements.txt
+# ============================================================
+
+# -- Web Framework --
+fastapi[standard]>=0.134.0
+uvicorn[standard]>=0.34.0
+
+# -- Database --
+sqlalchemy>=2.0.47
+psycopg2-binary>=2.9.11
+alembic>=1.15.0
+
+# -- Auth --
+pyjwt>=2.10.0
+passlib[bcrypt]>=1.7.4
+python-multipart>=0.0.22
+
+# -- Task Queue --
+celery[redis]>=5.4.0
+
+# -- Storage --
+boto3>=1.36.0
+
+# -- File Conversion --
+pillow>=12.1.1
+python-magic>=0.4.27
+
+# -- Notifications --
+redis>=5.2.0
+websockets>=14.0
+
+# -- Configuration --
+pydantic-settings>=2.7.0
+
+# -- Rate Limiting --
+slowapi>=0.1.9
+
+# -- Dev / Testing --
+# pytest>=8.3.0
+# pytest-asyncio>=0.25.0
+# httpx>=0.28.0
+# moto[s3]>=5.0.0

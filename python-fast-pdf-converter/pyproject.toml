@@ -1,0 +1,13 @@
+[project]
+name = "python-fast-pdf-converter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.134.0",
+    "pillow>=12.1.1",
+    "psycopg2-binary>=2.9.11",
+    "python-multipart>=0.0.22",
+    "sqlalchemy>=2.0.47",
+]
