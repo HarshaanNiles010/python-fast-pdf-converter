@@ -8,6 +8,6 @@ dependencies = [
     "fastapi[standard]>=0.134.0",
     "pillow>=12.1.1",
     "psycopg2-binary>=2.9.11",
-    "python-multipart>=0.0.22",
+    "python-multipart>=0.0.31",
     "sqlalchemy>=2.0.47",
 ]
