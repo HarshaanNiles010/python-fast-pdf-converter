@@ -40,7 +40,7 @@ redis>=5.2.0
 websockets>=14.0
 
 # -- Configuration --
-pydantic-settings>=2.7.0
+pydantic-settings>=2.14.2
 
 # -- Rate Limiting --
 slowapi>=0.1.9
